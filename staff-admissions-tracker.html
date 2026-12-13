@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admissions tracker (staff) | CIP</title>
+<meta name="description" content="Staff-only admissions dashboard mock-up.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Admissions tracker (staff) | CIP">
+<meta property="og:description" content="Staff-only admissions dashboard mock-up.">
+<meta property="og:image" content="assets/img/cip-logo.png">
+<link rel="icon" type="image/png" href="assets/img/cip-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="tracker">
+<header style="background:var(--ink);color:var(--white)">
+<div style="padding:14px 24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+<div style="display:flex;align-items:center;gap:12px"><img src="assets/img/cip-logo.png" alt="" style="width:44px;height:39px;object-fit:contain;background:var(--white);border-radius:8px;padding:2px"><span style="font-family:var(--font-head);font-weight:800;font-size:18px">CIP Admissions · Staff dashboard</span></div>
+<p style="margin:0;font-size:14px;color:var(--green-tint)">Admissions team · to be built in the Wix dashboard (members only)</p>
+</div>
+</header>
+<main id="main" style="padding:24px;display:flex;flex-direction:column;gap:24px">
+<div class="grid grid-sm">
+<div class="card" style="border:0;padding:18px"><p class="note" style="margin:0">New enquiries</p><p class="stat" style="color:var(--orange-btn)" data-stat="0">0</p></div>
+<div class="card" style="border:0;padding:18px"><p class="note" style="margin:0">Visits booked</p><p class="stat" data-stat="1">0</p></div>
+<div class="card" style="border:0;padding:18px"><p class="note" style="margin:0">Offers awaiting reply</p><p class="stat" data-stat="4">0</p></div>
+<div class="card" style="border:0;padding:18px"><p class="note" style="margin:0">Families onboarding</p><p class="stat" data-stat="5">0</p></div>
+</div>
+<div class="choice-row" style="margin:0;align-items:center">
+<span style="font-weight:600">Centre:</span>
+<button type="button" class="choice" data-centre-filter="all" aria-pressed="true">Both centres</button>
+<button type="button" class="choice" data-centre-filter="Parklands" aria-pressed="false">Parklands</button>
+<button type="button" class="choice" data-centre-filter="South C" aria-pressed="false">South C</button>
+<span style="margin-left:auto;font-size:14px;color:var(--orange-btn);font-weight:600">Placeholder families: no real child data</span>
+</div>
+<div class="board"><div class="board-cols" data-board></div></div>
+<div class="split" style="align-items:flex-start;gap:20px">
+<section class="card" style="border:0"><h2 style="font-size:20px">Today's bookings (from Wix Bookings)</h2>
+<p><strong>9:00</strong> · Centre visit · Parklands · [Family]</p>
+<p><strong>11:00</strong> · Centre visit · South C · [Family]</p>
+<p style="margin:0"><strong>14:00</strong> · Assessment and consultation · South C · [Family] · <strong style="color:var(--green)">Paid ✓</strong></p></section>
+<section class="card" style="border:0"><h2 style="font-size:20px">Automations (Wix Automations)</h2>
+<ul style="margin:0;padding-left:20px;color:var(--text)">
+<li><strong>New enquiry</strong>: instant email and WhatsApp with the virtual tour, prospectus and visit-booking link. No call needed.</li>
+<li><strong>Booking made</strong>: confirmation and a reminder 24 hours before, with directions.</li>
+<li><strong>No visit booked after 3 days</strong>: one friendly reminder with the tour link.</li>
+<li><strong>Assessment booked</strong>: payment taken at booking, receipt and pre-assessment questionnaire sent.</li>
+<li><strong>Offer sent</strong>: reminder after [X] days if not accepted.</li>
+<li><strong>Offer accepted</strong>: welcome email with onboarding checklist and form links.</li>
+<li><strong>Checklist complete</strong>: task to send the EFL invite and book induction.</li>
+</ul></section>
+</div>
+</main>
+</div>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
